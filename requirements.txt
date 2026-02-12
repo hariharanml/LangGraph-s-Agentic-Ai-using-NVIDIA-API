@@ -1,0 +1,6 @@
+langchain
+langgraph
+langchain-community
+langchain-nvidia-ai-endpoints
+python-dotenv
+selenium
